@@ -94,6 +94,17 @@ button:active{transform:scale(.97)}
 #toast.show{pointer-events:auto}
 .hero{padding-inline-end:112px}
 @media(max-width:560px){.hero-printer{width:64px;height:64px}.hero{padding-inline-end:92px}}
+/* === Stitch Direction A design layer (2026-12-17) — CSS only: logic, IDs and Arabic copy untouched; removing this block reverts the design === */
+body{background:var(--bg)}
+.hero{background:var(--card);border:1px solid var(--line);box-shadow:0 18px 40px -22px rgba(0,0,0,.65)}
+.tool-icon{background:rgba(20,184,166,.14)}
+.tool-card{box-shadow:0 10px 30px -18px rgba(0,0,0,.55)}
+.chips{flex-wrap:nowrap;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.bottomnav button.active{background:var(--teal);color:#04211e;border-radius:16px}
+.bottomnav button.active span{color:#04211e}
+input,select,textarea{border-radius:16px}
+.app-download h3,.app-download h4{color:var(--copper)}
 
 </style>
 </head>
